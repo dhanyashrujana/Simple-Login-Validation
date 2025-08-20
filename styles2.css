@@ -1,0 +1,37 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(to right, #89f7fe, #66a6ff);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+#loginForm{
+    background: linear-gradient(to right, pink, rgb(255,218,255));
+    padding: 20px;
+    border-radius: 8px;
+    width: 250x;
+    text-align: center;
+}
+
+h2{
+    margin-bottom: 15px;
+}
+
+input{
+    width: 90px;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button{
+    width: 95%;
+    padding: 8px;
+    background-color: rgb(211, 176, 237);
+    color: black;
+    border: none;
+
+}
